@@ -1,0 +1,30 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+}
+
+.container{
+    padding-left: 25vw;
+    padding-right: 25vw;
+    padding-top: 10vh;
+    padding-bottom: 10vh;
+}
+
+.container img{
+    width: 50vw;
+    height: 50vh;
+}
+
+.container button{
+    margin-top: 2vh;
+    padding: 1vh 2vw;
+    background: linear-gradient(to right, blue, purple);
+    color: white;
+    border: none;
+    font-size: 2vw;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+}
